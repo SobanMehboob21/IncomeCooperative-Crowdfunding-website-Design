@@ -1,0 +1,91 @@
+* {
+  outline: none;
+}
+
+html {
+  overflow-x: hidden;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  font-weight: 400;
+  background-color: #fff;
+  font-family: "Satoshi", sans-serif;
+  background-color: #000000;
+  min-height: 100vh;
+}
+
+a,
+span {
+  font-weight: 400;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+p,
+ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+/*  */
+.main__padding {
+  padding: 60px 40px;
+}
+.c__margin {
+  margin-left: 30px;
+}
+.box__Wrap {
+  margin-top: 90px;
+}
+.d__btn {
+  background: #ffffff;
+  border: 1px solid transparent;
+  border-radius: 26px;
+  color: #585b54;
+  padding: 5px 30px;
+}
+.p__btn {
+  background: #7f00ff;
+  color: #ffffff;
+  /* border: 1px solid transparent; */
+  border-radius: 24px;
+  padding: 8px 40px 8px 16px;
+  position: relative;
+  font-size: 1vw;
+  font-weight: 400;
+  border: 0.5px solid #FFFFFF;
+}
+.d__btn:hover {
+  background: #7f00ff;
+  color: #ffffff;
+}
+.p__btn:hover {
+  background: #ffffff;
+  color: #585b54;
+}
+.p__btn i {
+  /* color: #7f00ff;
+  background-color: #fff;
+  border-radius: 100%;
+  padding: 4px; */
+  color: #7f00ff;
+  background-color: #fff;
+  border-radius: 100%;
+  padding: 3px 6px;
+  position: absolute;
+  top: 5px;
+  right: 6px;
+}
+.r__btn {
+  border: 1px solid transparent;
+  background: #fff;
+  border-radius: 100%;
+  padding: 6px 10px;
+  font-size: 1.5vw;
+}
